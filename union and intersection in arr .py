@@ -1,0 +1,23 @@
+# n=int(input())
+# a=list(map(int,input().split()))
+# print(a)
+# n1=int(input())
+# b=list(map(int,input().split()))
+# print(b)
+# s1=set(a)
+# s2=set(b)
+# c=s1.union(s2) #s1|s2
+# print(c)
+# d=s1.intersection(s2)  #s1&s2
+# print(d)
+
+n=int(input())
+a=list(map(int,input().split()))
+print(a)
+n1=int(input())
+b=list(map(int,input().split()))
+print(b)
+s1=set(a)
+s2=set(b)
+print("union:",*(set(s1) | set(s2)))
+print("intersection:",*(set(s1)&set(s2)))

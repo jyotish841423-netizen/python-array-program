@@ -1,0 +1,7 @@
+n=int(input())
+a=list(map(int,input().split()))
+k=int(input())
+print(a)
+print(a[-k:])
+print(a[:-k])
+print(a[-k:]+a[:-k])
